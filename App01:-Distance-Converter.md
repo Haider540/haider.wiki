@@ -86,7 +86,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
+1. add 7 different units.
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
