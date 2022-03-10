@@ -41,6 +41,7 @@ Only one of the the following features is required to achieve an outstanding app
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
 ![Activity Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App01/ulm.JPG)
 ### Class Diagram
+![Activity Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App01/unittesting12.JPG)
 *The student should add a Class diagram of their completed App01 here*
 
 ## Required Screen Shots
