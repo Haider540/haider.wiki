@@ -98,8 +98,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 20 |obese | height = 5'8, weight = 93.1  | BMI 31 | 31 | correct result |
 | 21 |obese | height = 5'11, weight = 97.7 | BMI 30 | 30 | correct result |
 | 22 |obese | height = 5'7, weight = 90.9  | BMI 31 | 31 | correct result |
-| 02 |Underweight | height = 5'6, weight = 50.0| BMI = 17 |17 |correct result |
-| 02 |Underweight | height = 5'8, weight = 54.5 | BMI = 18 |18 |correct result |
+| 23 |Underweight | height = 5'6, weight = 50.0| BMI = 17 |17 |correct result |
+| 24 |Underweight | height = 5'8, weight = 54.5 | BMI = 18 |18 |correct result |
 
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
