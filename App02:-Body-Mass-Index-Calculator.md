@@ -78,24 +78,27 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |17  |correct result  |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |18  |correct result  |
-| 03 |healthy  | height = 1.625, weight = 45.5 | BMI 21 | 21 | correct result |
-| 04 |healthy  | height = 1.625, weight = 45.5 | BMI 21 | 21 | correct result |
-| 05 |healthy  | height = 1.625, weight = 45.5 | BMI 22 | 22 | correct result |
-| 06 |healthy  | height = 1.625, weight = 45.5 | BMI 20 | 20 | correct result |
-| 07 |underweight | height = 1.625, weight = 45.5 | BMI 17 | 17 | correct result |
-| 08 |underweight | height = 1.625, weight = 45.5 | BMI 17 | 17 | correct result |
-| 09 |underweight | height = 1.625, weight = 45.5 | BMI 18 | 18 | correct result |
-| 10 |underweight | height = 1.625, weight = 45.5 | BMI 18 | 18 | correct result |
-| 11 |  |  | BMI |  | correct result |
-| 12 |  |  | BMI |  | correct result |
-| 13 |  |  | BMI |  | correct result |
-| 14 |  |  | BMI |  | correct result |
-| 15 |  |  | BMI |  | correct result |
-| 16 |  |  | BMI |  | correct result |
-| 17 |  |  | BMI |  | correct result |
-| 18 |  |  | BMI |  | correct result |
-| 19 |  |  | BMI |  | correct result |
-| 20 |  |  | BMI |  | correct result |
+| 03 |healthy  | height = 5'3, weight = 54.5 | BMI 21 | 21 | correct result |
+| 04 |healthy  | height = 5'5, weight = 59.1 | BMI 21 | 21 | correct result |
+| 05 |healthy  | height = 5'7, weight = 65.9 | BMI 22 | 22 | correct result |
+| 06 |healthy  | height = 5'9, weight = 61.4 | BMI 20 | 20 | correct result |
+| 07 |underweight | height = 5'4, weight = 45.5 | BMI 17 | 17 | correct result |
+| 08 |underweight | height = 5'6, weight = 50 | BMI 17 | 17 | correct result |
+| 09 |underweight | height = 5'8, weight = 54.5 | BMI 18 | 18 | correct result |
+| 10 |underweight | height = 5'10, weight = 56.8 | BMI 18 | 18 | correct result |
+| 11 |overweight  | height = 5'6, weight = 70.5| BMI 25 | 25 | correct result |
+| 12 |overweight  | height = 5'9, weight = 81.8 | BMI 26 | 26 | correct result |
+| 13 |overweight  | height = 6, weight = 90.9 | BMI 27 | 27 | correct result |
+| 14 |overweight  | height = 6'2, weight = 97.7 | BMI 27 | 27 | correct result |
+| 15 |extremely obese  | height = 5, weight = 93.2 | BMI 40 | 40 | correct result |
+| 16 |extremely obese  | height = 5, weight = 95.5 | BMI 41 | 41 | correct result |
+| 17 |extremely obese  | height = 5, weight = 97.7 | BMI 42 | 42 | correct result |
+| 18 |extremely obese  | height = 5'1, weight = 97.7 | BMI 40 | 40 | correct result |
+| 19 |obese | height = 5'5, weight = 84.1  | BMI 30 | 30 | correct result |
+| 20 |obese | height = 5'8, weight = 93.1  | BMI 31 | 31 | correct result |
+| 21 |obese | height = 5'11, weight = 97.7 | BMI 30 | 30 | correct result |
+| 22 |obese | height = 5'7, weight = 90.9  | BMI 31 | 31 | correct result |
+
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
