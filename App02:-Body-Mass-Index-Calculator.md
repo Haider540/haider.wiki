@@ -76,8 +76,26 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |17  |correct result  |
+| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |18  |correct result  |
+| 03 |healthy  | height = 1.625, weight = 45.5 | BMI 21 | 21 | correct result |
+| 04 |healthy  | height = 1.625, weight = 45.5 | BMI 21 | 21 | correct result |
+| 05 |healthy  | height = 1.625, weight = 45.5 | BMI 22 | 22 | correct result |
+| 06 |healthy  | height = 1.625, weight = 45.5 | BMI 20 | 20 | correct result |
+| 07 |underweight | height = 1.625, weight = 45.5 | BMI 17 | 17 | correct result |
+| 08 |underweight | height = 1.625, weight = 45.5 | BMI 17 | 17 | correct result |
+| 09 |underweight | height = 1.625, weight = 45.5 | BMI 18 | 18 | correct result |
+| 10 |underweight | height = 1.625, weight = 45.5 | BMI 18 | 18 | correct result |
+| 11 |  |  | BMI |  | correct result |
+| 12 |  |  | BMI |  | correct result |
+| 13 |  |  | BMI |  | correct result |
+| 14 |  |  | BMI |  | correct result |
+| 15 |  |  | BMI |  | correct result |
+| 16 |  |  | BMI |  | correct result |
+| 17 |  |  | BMI |  | correct result |
+| 18 |  |  | BMI |  | correct result |
+| 19 |  |  | BMI |  | correct result |
+| 20 |  |  | BMI |  | correct result |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
