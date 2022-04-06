@@ -25,8 +25,6 @@ The user can:-
 ![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/usmm.JPG)
 *to be inserted by the student*
 ![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/uml.JPG)
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ### Black Box Testing
