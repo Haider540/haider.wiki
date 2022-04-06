@@ -22,9 +22,9 @@ The user can:-
 7. Add comments to a particular post.
 8. Like and unlike a particular post.
 ## Design
-### UML: Use Case Diagram (16 marks)
+![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/usmm.JPG)
 *to be inserted by the student*
-### UML: Class Diagram (14 marks)
+![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/uml.JPG)
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
