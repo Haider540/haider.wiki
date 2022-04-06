@@ -31,8 +31,8 @@ The user can:-
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. to make it usable online
+2. to allow there to be different colours for each user.
+3. to add option to follow other users.
+4. add a log in menu which might be good.
+5. restrict each user to only liking a post once.
