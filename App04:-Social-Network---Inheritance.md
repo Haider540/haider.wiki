@@ -26,7 +26,15 @@ The user can:-
 *to be inserted by the student*
 ![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/uml.JPG)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/1.JPG)
+![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/2.JPG)
+![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/3.JPG)
+![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/4.JPG)
+![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/5.JPG)
+![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/6.JPG)
+![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/7.JPG)
+![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/8.JPG)
+![Class Diagram](https://github.com/Haider540/haider/blob/master/ConsoleAppProject/App04/9.JPG)
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
